@@ -18,7 +18,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * Comprehensive UI Test Suite for Laravel Ecommerce Application
- * Tests run against: http://13.238.154.200:8081
+ * Tests run against: http://13.27.51.77:8081
  * 
  * Test Coverage:
  * - Homepage validation
@@ -35,7 +35,7 @@ public class EcommerceTest {
 
     private WebDriver driver;
     private WebDriverWait wait;
-    private static final String BASE_URL = "http://13.238.154.200:8081";
+    private static final String BASE_URL = "http://13.27.51.77:8081";
     private static final int WAIT_TIMEOUT = 10;
 
     /**
